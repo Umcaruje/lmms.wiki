@@ -8,12 +8,12 @@ by [@Umcaruje](http://github.com/Umcaruje)
 |By issue domain: | ![core](http://i.imgur.com/dbDeSYk.png) ![ui](http://i.imgur.com/NXge5pC.png) ![ux](http://i.imgur.com/mtdAhMZ.png) |
 
 |Special Labels: | |
-|----------|-----------|
+|:----------|:-----------:|
 |![critical](http://i.imgur.com/gR3JsXW.png) |For bugs that need a fix asap and are blocking regular development.|
 |![needs clarification](http://i.imgur.com/o4a55ha.png)|For poorly written issues that are not understandable / incomplete.|
 |![support request](http://i.imgur.com/ZJIT3m9.png)||
-|![wip](http://i.imgur.com/GEyz74R.png)||
+|![wip](http://i.imgur.com/GEyz74R.png)|For megaissues (needs a better name probably)|
 |![not our bug](http://i.imgur.com/9ZlKNUR.png)|For issues that aren't actually related to LMMS.|
 |![duplicate](http://i.imgur.com/DQDJDKW.png)|For issues that already exist.|
 |![invalid](http://i.imgur.com/n3UBq52.png)|For non-reproducible issues.|
-
+|![wontfix](http://i.imgur.com/hgU9NYn.png)|Valid issues that won't be addressed, for whatever reason|
