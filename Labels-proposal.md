@@ -17,3 +17,13 @@ by [@Umcaruje](http://github.com/Umcaruje)
 |![duplicate](http://i.imgur.com/DQDJDKW.png)|For issues that already exist.|
 |![invalid](http://i.imgur.com/n3UBq52.png)|For non-reproducible issues.|
 |![won't fix](http://i.imgur.com/dEJTyvn.png)|Valid issues that won't be addressed, for whatever reason|
+
+## What does a proper bug report have?
+
+A proper bug report
+* should be clear and concise, with as much good grammar as possible
+* should have exact steps to reproduce the reported problem 
+* if applicable, a backtrace of a crash should be included
+* backtraces should be wrapped up in code brackets  ( ``` ) 
+
+## What does a proper enhancement have?
