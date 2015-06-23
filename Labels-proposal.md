@@ -21,9 +21,22 @@ by [@Umcaruje](http://github.com/Umcaruje)
 ## What does a proper bug report have?
 
 A proper bug report
-* should be clear and concise, with as much good grammar as possible
-* should have exact steps to reproduce the reported problem 
-* if applicable, a backtrace of a crash should be included
-* backtraces should be wrapped up in code brackets  ( ``` ) 
+* Should be clear and concise, with as much good grammar as possible
+* Should have exact steps to reproduce the reported problem 
+* If applicable, a backtrace of a crash should be included
+ * Backtraces should be wrapped up in code brackets  ( ``` ) to avoid linking to non-related issues
+ * Longer backtraces (>40 lines) should be [gisted](https://gist.github.com/) rather than pasted in the report.
+ 
 
-## What does a proper enhancement have?
+## How does a well written issue look like?
+
+A well written issue 
+* Doesn't include the following: 'just', 'lmms needs', 'you should', 'add', 'fix', 'please add', please fix', 'drawler'
+* Only one forward slash (/) allowed for every 100 words, not counting links
+* When entered to google translate it must not leave a single word untranslated.
+
+## What is the order in which issues should be solved?
+
+* Issues with the `critical` label are of the highest priority and should be solved as soon as possible.
+* Issues that have a milestone have a higher priority than non-milestoned issues. The lower the milestone, the higher the priority.
+
