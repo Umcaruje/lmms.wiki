@@ -27,13 +27,13 @@ A proper bug report
 * Should have exact steps to reproduce the reported problem 
 * If applicable, a backtrace of a crash should be included
  * Backtraces should be wrapped up in code brackets  ( ``` ) to avoid linking to non-related issues
- * Longer backtraces (>40 lines) should be [gisted](https://gist.github.com/) rather than pasted in the report.
+ * Longer backtraces (>40 lines) should be [gisted](https://gist.github.com/) rather than pasted in the report, to improve readability.
  
 
 ## What does a well written issue look like?
 
 A well written issue 
-* Doesn't include the following: 'lmms needs', 'you should', 'add', 'fix', 'please add', please fix', 'drawler'
+* Doesn't include the following: 'lmms needs', 'you should add', 'drawler'
 * Does not have excessive formatting, as it greatly reduces readability
 * When entered to google translate it shouldn't leave a single word untranslated.
 
