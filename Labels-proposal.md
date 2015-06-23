@@ -40,5 +40,5 @@ A well written issue
 ## What is the order in which issues should be solved?
 
 * Issues with the `critical` label are of the highest priority and should be solved as soon as possible.
-* Issues that have a milestone have a higher priority than non-milestoned issues. The lower the milestone, the higher the priority.
+* Issues that have a milestone have a higher priority than non-milestoned issues. The lower the milestone version number, the higher the priority.
 
