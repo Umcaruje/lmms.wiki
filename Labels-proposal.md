@@ -18,6 +18,8 @@ by [@Umcaruje](http://github.com/Umcaruje)
 |![invalid](http://i.imgur.com/n3UBq52.png)|For non-reproducible issues.|
 |![won't fix](http://i.imgur.com/dEJTyvn.png)|Valid issues that won't be addressed, for whatever reason|
 
+If an issue is valid, confirmed and is well written, and is inside the scope, it should be labeled `bug` or `enhancement`, if it does not match that criteria, that means its either a `support request`, `invalid`, a `duplicate` or `needs clarification`.
+
 ## What does a proper bug report have?
 
 A proper bug report
