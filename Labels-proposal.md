@@ -34,8 +34,8 @@ A proper bug report
 
 A well written issue 
 * Doesn't include the following: 'lmms needs', 'you should', 'add', 'fix', 'please add', please fix', 'drawler'
-* Only one forward slash (`/`) allowed for every 100 words, not counting links
-* When entered to google translate it must not leave a single word untranslated.
+* Does not have excessive formatting, as it greatly reduces readability
+* When entered to google translate it shouldn't leave a single word untranslated.
 
 ## What is the order in which issues should be solved?
 
