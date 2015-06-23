@@ -30,7 +30,7 @@ A proper bug report
  * Longer backtraces (>40 lines) should be [gisted](https://gist.github.com/) rather than pasted in the report.
  
 
-## How does a well written issue look like?
+## What does a well written issue look like?
 
 A well written issue 
 * Doesn't include the following: 'lmms needs', 'you should', 'add', 'fix', 'please add', please fix', 'drawler'
