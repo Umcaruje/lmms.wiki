@@ -26,8 +26,8 @@ A proper bug report
 * Should be clear and concise, with as much good grammar as possible
 * Should have exact steps to reproduce the reported problem 
 * If applicable, a backtrace of a crash should be included
- * Backtraces should be wrapped up in code brackets  ( ``` ) to avoid linking to non-related issues
- * Longer backtraces (>40 lines) should be [gisted](https://gist.github.com/) rather than pasted in the report, to improve readability.
+ * Backtraces must be wrapped up in code brackets  ( ``` ) to avoid linking to non-related issues
+ * Longer backtraces (>40 lines) must be [gisted](https://gist.github.com/) rather than pasted in the report, to improve readability.
  
 
 ## What does a well written issue look like?
