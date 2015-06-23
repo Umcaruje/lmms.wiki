@@ -1,4 +1,4 @@
-###Labels Proposal v0.2
+###Labels Proposal v0.3
 by [@Umcaruje](http://github.com/Umcaruje)
 
 ***
