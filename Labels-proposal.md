@@ -22,7 +22,7 @@ If an issue is valid, confirmed and is well written, and is inside the scope, it
 ***
 ## Guidelines for writing proper issues:
 
-Before posting your issue on the LMMS issue tracker, always use the search function to check out if someone has reported the same thing you wanted to post, so we avoid duplicate issues on the tracker.
+*Before posting your issue on the LMMS issue tracker, always use the search function to check out if someone has reported the same thing you wanted to post, so we avoid duplicate issues on the tracker.*
 
 A well written issue 
 * Has correct spelling and grammar, and is as clear and concise as possible
