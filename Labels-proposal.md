@@ -24,18 +24,18 @@ If an issue is valid, confirmed and is well written, and is inside the scope, it
 
 *Before posting your issue on the LMMS issue tracker, always use the search function to check out if someone has reported the same thing you wanted to post, so we avoid duplicate issues on the tracker.*
 
-A well written issue 
+A well written issue:
 * Has correct spelling and grammar, and is as clear and concise as possible
 * Is not very broad and should be focusing on only one problem (exceptions are the meta issues which bind several issues together)
 * Does not have excessive formatting, as it greatly reduces readability
-* When entered to google translate it shouldn't leave a single word untranslated.
+* When entered to google translate it shouldn't leave a single word untranslated
 
-A proper bug report
+A proper bug report:
 * Should be clear and concise, with as much good grammar as possible
 * Should have exact steps to reproduce the reported problem 
 * If applicable, a backtrace of a crash should be included
  * Backtraces must be wrapped up in code brackets  ( ``` ) to avoid linking to non-related issues
- * Longer backtraces (>40 lines) must be [gisted](https://gist.github.com/) rather than pasted in the report, to improve readability.
+ * Longer backtraces (>40 lines) must be [gisted](https://gist.github.com/) rather than pasted in the report, to improve readability
 
 ## What is the order in which issues should be solved?
 
