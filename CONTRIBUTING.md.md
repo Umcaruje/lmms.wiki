@@ -1,9 +1,14 @@
 # Contributing to LMMS
 
+Contents:
+* [Posting Issues](#Posting_Issues)
+* [Labels Information](#Labels_Information)
+* [Prioritization](#Prioritization)
+
 ## Posting Issues
 
 ### Finding the bug
-In your daily endaveours through the mystical paths of music, if you encounter a bug in LMMS, you should first find a valuable way of reproducing it. If there is a non-reproducible glitch, it's going to be hard to fix. If it isn't an issue that affects your workflow in LMMS drastically, it's not worth submitting in the first place, until you find a way to reproduce it.
+In your daily endeavors through the mystical paths of music, if you encounter a bug in LMMS, you should first find a valuable way of reproducing it. If there is a non-reproducible glitch, it's going to be hard to fix. If it isn't an issue that affects your workflow in LMMS drastically, it's not worth submitting in the first place, until you find a way to reproduce it.
 
 Before even looking to make an issue about a problem, __search the issue tracker__ for the problem you experienced. There is a big chance someone (maybe even you!) had the same problem and submitted it. 
 
@@ -61,7 +66,7 @@ Your enhancement should be reasonable, and doable in some amount of time. If you
 
 If an issue is valid, confirmed, well written, and within the scope of LMMS, it should be labeled with `bug` or `enhancement`. If it does not match that criteria, that means its either a `support request`, `invalid`, a `duplicate` or it `needs clarification`.
 
-## Prioritisation
+## Prioritization
 
 What is the order in which issues should be solved?
 
