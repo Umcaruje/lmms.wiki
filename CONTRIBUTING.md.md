@@ -9,7 +9,7 @@ If you want to submit a pull request to LMMS, you should read the [Coding conven
 ## Posting Issues
 
 ### Finding the bug
-In your daily endeavors through the mystical paths of music, if you encounter a bug in LMMS, you should first find a valuable way of reproducing it. If there is a non-reproducible glitch, it's going to be hard to fix. If it isn't an issue that affects your workflow in LMMS drastically, it's not worth submitting in the first place, until you find a way to reproduce it.
+In your daily endeavors through the mystical paths of music, if you encounter a bug in LMMS, you should first find a valuable way of reproducing it. If there is a non-reproducible glitch, it's going to be hard to fix. If it isn't an issue that affects your workflow in LMMS drastically, you might want to hold off on posting it, since small non-reproducible issues will just clutter up the issue tracker.
 
 Before even looking to make an issue about a problem, __search the issue tracker__ for the problem you experienced. There is a big chance someone (maybe even you!) had the same problem and submitted it. 
 
