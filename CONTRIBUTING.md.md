@@ -40,8 +40,7 @@ At the end you should provide your LMMS version, and your OS. If the issue is so
 
 Nobody needs to know your processor or your motherboard or your RAM. 99% of the time that is not needed, so don't put it there. If it is needed, someone will ask you to provide that info.
 
-
-An example of a decent bug report is [#1875](https://github.com/LMMS/lmms/issues/1875), if your issue looks similar to that, you did a good job.
+An example of a decent bug report is [#1875](https://github.com/LMMS/lmms/issues/1875): if your issue looks similar to that, you did a good job.
 
 ### A word or two about enhancement issues and feature requests
 
