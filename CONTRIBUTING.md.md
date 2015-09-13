@@ -40,6 +40,9 @@ At the end you should provide your LMMS version, and your OS. If the issue is so
 
 Nobody needs to know your processor or your motherboard or your RAM. 99% of the time that is not needed, so don't put it there. If it is needed, someone will ask you to provide that info.
 
+
+An example of a decent bug report is [#1875](https://github.com/LMMS/lmms/issues/1875), if your issue looks similar to that, you did a good job.
+
 ### A word or two about enhancement issues and feature requests
 
 When filing enhancement issues, you should also follow the simple rules from above: always search before you make an issue, and have a clean title and description. Note that `Please fix these 146 things` or `Make LMMS work like FL Studio` or `Add this here cause I said so` kinds of issues aren't acceptable and they will be closed.
