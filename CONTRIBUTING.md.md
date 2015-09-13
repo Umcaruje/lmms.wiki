@@ -5,6 +5,7 @@ Contents:
 * [Labels Information](#Labels_Information)
 * [Prioritization](#Prioritization)
 
+If you want to submit a pull request to LMMS, you should read the [Coding conventions](https://github.com/LMMS/lmms/wiki/Coding-conventions) and the [Submitting a patch](https://github.com/LMMS/lmms/wiki/Submitting-a-patch) article on our wiki.
 ## Posting Issues
 
 ### Finding the bug
