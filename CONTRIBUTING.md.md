@@ -24,7 +24,13 @@ After a nice title, here's what you need to have in your issue:
 
 Most importantly, your issue should be clean. /There/ ___is___ no _need_ to __have__ excessive -formatting-. 
 
-You should include steps to reproduce the issue and format them using a numbered or bulleted list.
+Your issue should have steps to reproduce the issue. When writing the steps,
+
+* You should use lists.
+* Lists are much more readable.
+
+1. There are also numbered lists.
+1. You can use them too, if you fancy that kind of thing.
 
 If the issue is a graphical bug, you should provide a screenshot or a screen recording of it (preferably as a GIF).
 
