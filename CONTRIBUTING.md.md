@@ -48,4 +48,3 @@ An example of a decent bug report is [#1875](https://github.com/LMMS/lmms/issues
 When filing enhancement issues, you should also follow the simple rules from above: always search before you make an issue, and have a clean title and description. Note that `Please fix these 146 things` or `Make LMMS work like FL Studio` or `Add this here cause I said so` kinds of issues aren't acceptable and they will be closed.
 
 Your enhancement should be reasonable, and doable in some amount of time. If you just have a vague idea instead of a clear concept, it's better to post on the [forums](https://lmms.io/forum) first, to get feedback from users, and only then come back to the issue tracker when you reach some kind of concept for your idea to be implemented in LMMS.
-
